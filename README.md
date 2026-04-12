@@ -23,10 +23,9 @@ I'm a Master's student in **Computer Science** (M.S.C.S.E.) at [**Georgia Instit
 
 ## Skills
 
-- **Programming:** Python (PyTorch, NumPy, SciPy), MATLAB, C++ (OpenMP/CUDA basics)
+- **Programming:** Python (PyTorch, NumPy, SciPy), MATLAB
 - **ML Domains:** Generative Models, Flow Matching, Diffusion Models, LLMs, Molecular ML
-- **Mathematics:** Numerical Methods, Stochastic Processes, Homogenization Theory, Robust Statistics
-- **Tools:** Git, Linux, HPC clusters
+- **Mathematics:** Numerical Methods, Stochastic Processes, Robust Statistics
 
 ---
 
