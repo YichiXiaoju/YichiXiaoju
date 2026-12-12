@@ -1,4 +1,4 @@
-![Yichi Zhang — Generative models and AI for science. Noise resolves into two spirals.](./assets/denoising.svg)
+![Yichi Zhang — Representation Learning and Deep Generative Models. Noise resolves into two spirals.](./assets/denoising.svg)
 
 <p align="center">
   <br>
@@ -9,7 +9,7 @@
 I'm Yichi, a master's student in Computational Science and Engineering at **Georgia Tech**. I keep coming back to one question. How does structure emerge from noise?
 
 ```yaml
-research  : generative models, representation learning, AI for science
+research  : Representation Learning, Deep Generative Models
 toolkit   : Python, PyTorch, MATLAB, Java
 ```
 
