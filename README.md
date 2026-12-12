@@ -8,10 +8,11 @@
 
 I'm Yichi, a master's student in Computational Science and Engineering at **Georgia Tech**. I keep coming back to one question. How does structure emerge from noise?
 
-```yaml
-research  : Representation Learning, Deep Generative Models
-toolkit   : Python, PyTorch, MATLAB, Java
-```
+**Research** &nbsp; Representation Learning &nbsp; · &nbsp; Deep Generative Models
+
+<p align="center">
+  <img src="./assets/toolkit.svg" width="600" alt="Python, PyTorch, Hugging Face, MATLAB, Java">
+</p>
 
 I like proofs that fit on a page, code that reads like the math, and plots that make you pause.
 
