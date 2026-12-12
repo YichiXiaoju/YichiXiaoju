@@ -1,4 +1,4 @@
-![Yichi Zhang — Representation Learning and Deep Generative Models. Noise resolves into two spirals.](./assets/denoising.svg)
+![Yichi Zhang — Representation Learning and Deep Generative Models. A twisted wireframe ring in blue and mint.](./assets/denoising.svg)
 
 <p align="center">
   <br>
