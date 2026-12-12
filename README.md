@@ -1,4 +1,4 @@
-![Yichi Zhang — Representation Learning and Deep Generative Models. A twisted wireframe ring in blue and mint.](./assets/denoising.svg)
+![Yichi Zhang — Representation Learning and Deep Generative Models. A twisted wireframe ring in blue and mint.](./assets/wireframe.svg)
 
 <p align="center">
   <br>
