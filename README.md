@@ -2,20 +2,20 @@
 
 <p align="center">
   <br>
-  <strong><em>Rise above, focus on science.</em></strong>
+  Master's student in Computational Science &amp; Engineering at <b>Georgia Tech</b>.<br>
+  Curious how structure emerges from noise.
   <br><br>
 </p>
 
-I'm Yichi, a master's student in Computational Science and Engineering at **Georgia Tech**. I keep coming back to one question. How does structure emerge from noise?
-
-**Research** &nbsp; Representation Learning &nbsp; · &nbsp; Deep Generative Models
-
 <p align="center">
-  <img src="./assets/toolkit.svg" width="600" alt="Python, PyTorch, Hugging Face, MATLAB, Java">
+  <img src="./assets/stack.svg" width="100%" alt="Python, PyTorch, Hugging Face, MATLAB, Java">
 </p>
 
-I like proofs that fit on a page, code that reads like the math, and plots that make you pause.
-
----
-
-[Website](https://yichixiaoju.github.io/YichiZhang.github.io/) &nbsp; / &nbsp; [Email](mailto:yzhang4430@gatech.edu)
+<p align="center">
+  <br>
+  <sub><em>Rise above, focus on science.</em></sub>
+  <br><br>
+  <a href="https://yichixiaoju.github.io/YichiZhang.github.io/">Website</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:yzhang4430@gatech.edu">Email</a>
+</p>
